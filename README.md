@@ -2,7 +2,7 @@
 
 Site d'une imprimerie, dont j'ai codé le carrousel de la bannière en JavaScript. C'est mon premier projet en JavaScript, dans la formation OpenClassrooms.
 
-**[Voir le site en ligne](https://wesley971.github.io/Print-it/)**
+**[Voir le site en ligne](https://wesley971.github.io/Print-It/)**
 
 ![Bannière de Print it! avec le carrousel et ses points de navigation](docs/screenshots/carrousel.jpg)
 
